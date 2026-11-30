@@ -10,7 +10,7 @@ include("../secrets.jl")
 
 using Chain, DataFrames, MiniLoggers, DuckDB, PyCall, HTTP, JSON, CSV, XML, ZipFile,
       TimeZones, Hyperscript, AlgebraOfGraphics, CairoMakie
-using Statistics, Printf, InteractiveUtils
+using Statistics, Printf, InteractiveUtils, Base64
 
 @pyinclude("src/email.py")
 
@@ -22,6 +22,7 @@ include("constants.jl")
 include("interaction_designer.jl")
 include("movisensxs.jl")
 include("redcap.jl")
+include("syncandshare.jl")
 include("preparation.jl")
 include("update.jl")
 include("metadata.jl")

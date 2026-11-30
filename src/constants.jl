@@ -227,3 +227,9 @@ const CODES_MANIA = [
     # bipolar (unknown)
     "31.8", "31.9"
 ]
+
+const MONTHS = [
+    "Januar", "Februar", "März", "April",
+    "Mai", "Juni", "Juli", "August",
+    "September", "Oktober", "November", "Dezember",
+]
