@@ -68,7 +68,7 @@ To have the scripts run automatically at a specific time, a corresponding entry 
 crontab -e
 ```
 
-The following lines run the update, signal and feedback scripts daily and the compliance scripts weekly.
+The following lines run the update, signal, feedback and visual scripts daily, and the compliance scripts weekly.
 
 ```plain
 30 5 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/update.jl 1'
@@ -80,6 +80,9 @@ The following lines run the update, signal and feedback scripts daily and the co
 15 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/feedback.jl 1'
 20 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/feedback.jl 2'
 25 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/feedback.jl 3'
+45 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/visual.jl 1'
+50 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/visual.jl 2'
+55 6 * * 0-6 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/visual.jl 3'
 30 8 * * 1 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/compliance.jl 1'
 35 8 * * 1 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/compliance.jl 2'
 40 8 * * 1 bash -l -c 'cd /home/ubuntu/DAWN && julia --project scripts/compliance.jl 3'
