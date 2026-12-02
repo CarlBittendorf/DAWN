@@ -31,12 +31,13 @@ function script()
         )
 
         getproperty(:Participant)
+        unique
     end
 
     for participant in participants
         df_figure = @chain df begin
             subset(:Participant => ByRow(isequal(participant)))
-            transform(:Date => enumerate_days => :Day; ungroup=false)
+            transform(:Date => enumerate_days => :Day)
             select(:Participant, :Date, :Day, variables...)
 
             transform(
