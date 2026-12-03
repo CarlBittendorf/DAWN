@@ -9,7 +9,7 @@ include("types.jl")
 include("../secrets.jl")
 
 using Chain, DataFrames, MiniLoggers, DuckDB, PyCall, HTTP, JSON, CSV, XML, ZipFile,
-      TimeZones, Hyperscript, AlgebraOfGraphics, CairoMakie
+    TimeZones, Hyperscript, BOCPD, AlgebraOfGraphics, CairoMakie
 using Statistics, Printf, InteractiveUtils, Base64
 
 @pyinclude("src/email.py")
